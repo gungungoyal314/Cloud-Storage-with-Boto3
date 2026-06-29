@@ -1,0 +1,11 @@
+Student_ID,Name,Age,Gender,Course,Branch,Semester,City,Marks,Attendance
+101,Aarav Sharma,20,Male,BTech,CSE,5,Jaipur,88,92
+102,Diya Verma,21,Female,BTech,AI,5,Kota,91,95
+103,Rohan Singh,20,Male,BTech,ECE,5,Ajmer,76,85
+104,Priya Gupta,22,Female,BTech,IT,7,Udaipur,84,90
+105,Arjun Mehta,21,Male,BTech,CSE,5,Jodhpur,95,98
+106,Sneha Jain,20,Female,BTech,AI,5,Jaipur,89,93
+107,Karan Yadav,22,Male,BTech,ME,7,Alwar,72,80
+108,Ananya Kapoor,21,Female,BTech,CSE,5,Sikar,93,97
+109,Rahul Choudhary,20,Male,BTech,AI,5,Bhilwara,81,88
+110,Meera Joshi,22,Female,BTech,ECE,7,Bikaner,87,91

@@ -1,0 +1,2 @@
+Hello AWS
+My first S3 upload using AWS CLI
